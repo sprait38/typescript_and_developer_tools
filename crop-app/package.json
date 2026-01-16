@@ -1,0 +1,16 @@
+{
+  "name": "crop-app",
+  "version": "1.0.0",
+
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "croppie": "^2.6.5",
+    "parcel": "^2.16.3"
+  }
+}

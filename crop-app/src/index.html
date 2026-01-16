@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Crop App</title>
+    <!-- Подключаем стили -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Вырезания изображения</h1>
+    
+    <!-- Элемент для загрузки файла -->
+    <input type="file" id="uploadImage" accept="image/*"/>
+    
+    <!-- Контейнер для выбранного изображения -->
+    <div id="imagePreview"></div>
+    
+    <!-- Кнопка для сохранения результирующего изображения -->
+    <button id="downloadButton">Скачать изображение</button>
+</div>
+
+<!-- Подключение скрипта -->
+<script type="module" src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fafafa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+    padding: 2rem;
+    max-width: 600px;
+    width: 100%;
+}
+
+#imagePreview img {
+    max-width: 100%;
+    display: block;
+    margin-bottom: 1rem;
+}
+
+button {
+    cursor: pointer;
+    padding: 0.5rem 1rem;
+    color: white;
+    background-color: #3b81ff;
+    border-radius: 4px;
+    transition: all .2s ease-in-out;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
