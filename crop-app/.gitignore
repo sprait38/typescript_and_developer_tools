@@ -1,0 +1,16 @@
+# зависимости
+node_modules/
+
+# сборка Parcel
+dist/
+.parcel-cache/
+
+# логи
+*.log
+npm-debug.log*
+
+# файлы ОС и редакторов
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
